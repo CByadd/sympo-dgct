@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: "Open Sans", sans-serif; */
+  font-family: "Raleway", sans-serif;
+}
+
+:root {
+  --primary-blue: #007BFF;  /* Electric Blue - Main accent */
+  --primary-black: #121212; /* Charcoal Black - Background */
+  --primary-gray: #E0E0E0;  /* Light Gray - UI Elements */
+
+  --secondary-pink: #D72638; /* Onion Pink - Highlights, Buttons */
+  --secondary-blue: #4169E1; /* Royal Blue - Headings, Accents */
+
+  --text-color: #ffffff;     /* Default Text Color */
+  --background-color: var(--primary-black);
+}
+
+
+body{
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  position: relative;
+  background: black;
+  width: 100dvw;
+  height: 100%;
+  overflow-x: hidden;
+
+}
